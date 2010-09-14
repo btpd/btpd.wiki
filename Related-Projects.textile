@@ -6,6 +6,6 @@ h1. Graphical interfaces
 
 h1. Web interfaces
 
-|"btmon":http://www.smcc.demon.nl/btmon/|a BTPD monitor tool|-|
+|"btmon":http://www.smcc.demon.nl/btmon/|a BTPD monitor tool|!http://www.smcc.demon.nl/btmon/btmon-snapshot-small.png!:http://www.smcc.demon.nl/btmon/btmon-snapshot.png|
 |"btpd-webui":http://code.google.com/p/btpd-webui/|web UI for btpd|!http://github.com/downloads/btpd/btpd/btpdwebui-screenshot-sm.png!:http://btpd-webui.googlecode.com/files/btpdwebui-shot.jpg|
-|"php-btpd":http://code.google.com/p/php-btpd/|PHP5 Web interface for BTPD|-|
+|"php-btpd":http://code.google.com/p/php-btpd/|PHP5 Web interface for BTPD|!http://lh6.ggpht.com/_Mkzz3XKNGGA/SEmZA3cNV8I/AAAAAAAACok/zM4VWSx17ks/s128/screenshot-torrents_list.png!:http://picasaweb.google.com/Partiz/PhpBtpd/#5208862684192004034|
