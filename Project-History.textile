@@ -3,7 +3,7 @@ h1. Early btpd
 Richard Nyberg started btpd back in 20XX.  Little is known about btpd releases 0.1-0.7 other than what was recorded in the "CHANGES":http://github.com/btpd/btpd/blob/master/CHANGES file.
 
 h1. Current btpd
-* 2005/12/29 - original mailing list started
+* 2005/12/29 - "original mailing list":http://lists.stargirl.org/listinfo/btpd-users started
 * 2006/02/12 - btpd 0.8 released
 ** btpd uses pthreads
 ** per-torrent directory configuration
