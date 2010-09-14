@@ -1,0 +1,47 @@
+h2. Braces
+
+* Braces start on the same line as an if/for/do/while/struct block
+* End braces are on their own lines, indented to the starting of the block, e.g.:
+
+<pre>for (i = 0; i < COUNT; i++) {
+    /* code here, indented by 4 spaces */
+}</pre>
+
+h2. Indentation
+
+We use 4 spaces for indentation.
+
+h2. Whitespace
+
+* A space (or newline) should follow ; , = characters.
+* A space in front of = and ( except for function calls. e.g.:
+@for (i = 0; i < COUNT; i++)@
+@ipc_response(ipc, res, rlen);@
+* All whitespace should be removed from the end of line
+
+h2. Comments
+
+* Every function added in any header file should be documented.
+* Only use C89 "/* */" comments, not C++/C99 one-line "//" comments:
+
+<pre>// Don't use these comments!
+
+/* This is a single line comment */
+
+/* This is the preferred multi-line comment format.  Multiple
+ * lines!
+ */</pre>
+
+h2. Function Definitions
+
+* There should be a newline between the return type of the function and the function's name
+* Wrap parameters at roughly 80 characters
+e.g.:
+
+<pre>
+const char *
+ipc_strerror(enum ipc_err rr)
+{
+        /* code! */
+}
+</pre>
