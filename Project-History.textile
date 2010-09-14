@@ -25,8 +25,9 @@ h1. Current btpd
 ** remove libevent dependency
 * 2009/02/09 - btpd 0.15 released
 ** bugfixes
-
-h1. Future btpd
-* 2010/08/?? - btpd 0.16
+* 2010/08/03 - btpd 0.16
 ** add multiple torrents in one command
 ** raw list output
+
+h1. Future btpd
+* 2010/09/?? - btpd 0.17
