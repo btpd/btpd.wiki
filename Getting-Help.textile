@@ -1,0 +1,15 @@
+h3. Wiki
+
+The wiki here contains lots of great information about common questions and tips for running btpd.
+
+h3. man pages
+
+Did you know that btpd has man pages now?  Try 'man btpd' or 'man btcli' for detailed description of the options.
+
+h3. Mailing List
+
+The "btpd-users mailing list":http://groups.google.com/group/btpd-users is probably the best point of contact if the wiki and man pages fail you.  There are plenty of knowledgeable users who are active on the list.
+
+h3. IRC
+
+You can sometimes find someone idling on #btpd on irc.freenode.net .  Your best bet is the btpd-users mailing list though.
