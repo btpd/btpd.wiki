@@ -1,0 +1,21 @@
+h2. Steps for Bug Report Submission
+
+# "Search for existing bug reports":http://github.com/btpd/btpd/issues, to avoid submitting a duplicated
+# Create a new issue
+#* Note: You must be logged in to GitHub in order to submit or comment on issues.
+# Items to include with issue
+#* Anything pertinent from the btpd log file (default is ~/.btpd/log )
+#* Steps to reproduce
+#* A backtrace if available
+
+h2. Obtaining a backtrace
+* For an already running btpd:
+*# @gdb /path/to/btpd `cat ~/.btpd/pid`@
+*# @(gdb) continue@
+*# Induce crash
+*# @(gdb) bt full@
+* Running with btpd in the foreground
+*# @gdb /path/to/btpd
+*# @(gdb) run --no-daemon [other btpd arguments]@
+*# Induce crash
+*# @(gdb) bt full@
