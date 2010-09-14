@@ -1,0 +1,6 @@
+* BtpG - perlTk GUI
+* btmon
+* btpd-webui
+* btpd-front - OS X front-end
+* gbtpd - GTK+ front-end
+* php-btpd
