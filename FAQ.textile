@@ -1,0 +1,2 @@
+# Is btpd a BitTorrent tracker?
+#* No, btpd is a BitTorrent client.  It is a client that runs as a daemon so you do not need an active terminal or GUI to let it run.
