@@ -1,6 +1,9 @@
-* BtpG - perlTk GUI
-* btmon
-* btpd-webui
-* btpd-front - OS X front-end
-* gbtpd - GTK+ front-end
-* php-btpd
+h1. Graphical based UI
+* "BtpG":http://lists.stargirl.org/pipermail/btpd-users/2007-October/000300.html - perlTk GUI
+* "btpd-front":http://sourceforge.net/projects/btpd-front/ - OS X front-end
+* "gbtpd":http://code.google.com/p/gbtpd/ - GTK+ BitTorrent Protocol Daemon Interface
+
+h1. Web based UI
+* "btmon":http://www.smcc.demon.nl/btmon/ - a BTPD monitor tool
+* "btpd-webui":http://code.google.com/p/btpd-webui/ - web UI for btpd
+* "php-btpd":http://code.google.com/p/php-btpd/ - PHP5 Web interface for BTPD
