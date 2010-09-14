@@ -1,0 +1,27 @@
+h2. Pre-Release
+
+# Decide on issues and features to include in release
+# Fix/implement issues and features
+# Ensure the date and version number are correct in CHANGES, README, configure.ac, docs/
+# Run 'make distcheck' and fix any problems it turns up
+# Make a test tarball and test to make sure everything works
+
+h2. Release
+
+# Tag the revision for the version
+#* e.g.: @git tag -a v0.15 b1328@
+# Push tag to remote
+#* e.g.: @git push origin v0.15@
+# Run autoconf and automake:
+#* @aclocal && autoconf && automake -ac@
+# Run configure script to generate Makefile
+#* @./configure@
+# Create the release tarball
+#* @make dist@
+# Upload tarball to GitHub
+# Developers test new build with variety of torrents, trackers, clients
+# Send release announcement to btpd-users mailing list
+# Update freshmeat.net
+
+h2. Post Release
+# Increment version number in configure.ac
