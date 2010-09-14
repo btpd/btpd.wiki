@@ -1,11 +1,11 @@
 h1. Graphical interfaces
 
 |"BtpG":http://lists.stargirl.org/pipermail/btpd-users/2007-October/000300.html|perlTk GUI|-|
-|"btpd-front":http://sourceforge.net/projects/btpd-front/|OS X front-end|-|
-|"gbtpd":http://code.google.com/p/gbtpd/|GTK+ BitTorrent Protocol Daemon Interface|-|
+|"btpd-front":http://sourceforge.net/projects/btpd-front/|OS X front-end|!http://sourceforge.net/dbimage.php?id=99842!:http://sourceforge.net/dbimage.php?id=99843!|
+|"gbtpd":http://code.google.com/p/gbtpd/|GTK+ BitTorrent Protocol Daemon Interface|!http://github.com/downloads/btpd/btpd/gbtpd-screenshot-sm.png!:http://github.com/downloads/btpd/btpd/gbtpd-screenshot-lg.png|
 
 h1. Web interfaces
 
 |"btmon":http://www.smcc.demon.nl/btmon/|a BTPD monitor tool|-|
-|"btpd-webui":http://code.google.com/p/btpd-webui/|web UI for btpd|!http://github.com/downloads/btpd/btpd/btpdwebui-screenshot-sm.png!|
+|"btpd-webui":http://code.google.com/p/btpd-webui/|web UI for btpd|!http://github.com/downloads/btpd/btpd/btpdwebui-screenshot-sm.png!:http://btpd-webui.googlecode.com/files/btpdwebui-shot.jpg|
 |"php-btpd":http://code.google.com/p/php-btpd/|PHP5 Web interface for BTPD|-|
