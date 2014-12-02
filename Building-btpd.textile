@@ -1,7 +1,9 @@
 h2. Build Dependencies
 * make (and autoconf, automake if building from git)
 * C99 compiler (gcc 3 and up should suffice)
-* openssl (and libssl-dev on Debian based systems)
+* openssl
+  - libssl-dev is required on Debian based systems
+  - openssl-devel is required on Redhat based systems
 
 h2. Building btpd from the source tarballs
 # $ @./configure --prefix=/usr@
