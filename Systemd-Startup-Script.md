@@ -13,7 +13,7 @@ User=USERNAMEHERE
 Group=USERNAMEHERE
 PIDFile=/home/USERNAMEHERE/.btpd/pid
 ExecStart=/bin/btpd
-ExecStop=btcli kill
+ExecStop=/bin/btcli kill
 TimeoutSec=300
 
 [Install]
