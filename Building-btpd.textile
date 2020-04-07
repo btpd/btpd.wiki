@@ -1,5 +1,5 @@
 h2. Build Dependencies
-* make (and autoconf, automake if building from git)
+* make
 * C99 compiler (gcc 3 and up should suffice)
 * openssl
   - libssl-dev is required on Debian based systems
@@ -10,11 +10,3 @@ h2. Building btpd from the source tarballs
 # $ @make@
 # $ @make install@
 Note: 'make install' will try to copy files to the path specified by =='--prefix'== in the configure step and thus needs appropriate permission.
-
-h2. Building btpd from git
-
-Building from git requires a few extra steps to generate the configure script first:
-# $ @aclocal@
-# $ @autoconf@
-# $ @automake -ac@
-# You should now have the configure script generated and can follow the steps above for building from source tarballs.
