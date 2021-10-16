@@ -8,5 +8,5 @@ h2. Build Dependencies
 h2. Building btpd from the source tarballs
 # $ @./configure --prefix=/usr@
 # $ @make@
-# $ @make install@
+# $ @sudo make install@
 Note: 'make install' will try to copy files to the path specified by =='--prefix'== in the configure step and thus needs appropriate permission.
